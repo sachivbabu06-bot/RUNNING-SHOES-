@@ -1,0 +1,6 @@
+{
+  "name": "Sole Surge - Running Shoe Mobile Runner",
+  "description": "High-octane mobile runner game where you sprint, dodge obstacles, customize carbon-plate sneakers, and hit supersonic strides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
